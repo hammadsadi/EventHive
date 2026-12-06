@@ -5,5 +5,6 @@ dotenv.config({
 });
 const config = {
   port: process.env.PORT || 5050,
+  connection_string: process.env.DATABASE_URL,
 };
 export default config;
